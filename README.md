@@ -1,4 +1,4 @@
 # alokmishra-demo
 this is my first git repository
 <br>
-Author - Alok Mishra
+Author - Alok (Mishra family)
